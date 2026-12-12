@@ -1,0 +1,9 @@
+streamlit>=1.38
+pandas>=2.1
+numpy>=1.26
+plotly>=5.22
+yfinance>=0.2.40
+feedparser>=6.0.11
+vaderSentiment>=3.3.2
+requests>=2.31
+python-dotenv>=1.0
